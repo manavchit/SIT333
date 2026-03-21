@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>task2_2P</name>
+=======
+	<name>selenium-test</name>
+>>>>>>> branch 'master' of https://github.com/manavchit/SIT333.git
 	<comment></comment>
 	<projects>
 	</projects>
